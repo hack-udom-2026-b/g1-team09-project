@@ -2,4 +2,4 @@
 
 เว็บออนไลน์ของเรา
 
-https://hack-g1-team09-project.hack-udom-2026.workers.dev
+https://hack-g1-team09-project.hack-udom-2026-b.workers.dev
